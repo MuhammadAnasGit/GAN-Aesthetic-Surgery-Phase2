@@ -1,0 +1,7 @@
+model,procedure,n_pairs,full_ssim,full_psnr,full_l1,masked_ssim,masked_psnr,masked_l1
+pix2pix,nose,174,0.7071,25.0,9.12,0.7569,26.06,8.08
+pix2pix,eyelid,130,0.6672,24.68,9.6,0.7125,25.4,9.08
+pix2pix,facial_bones,106,0.7052,24.81,9.21,0.7073,24.88,9.21
+cyclegan,nose,174,0.4503,15.34,32.15,0.4973,17.14,26.8
+cyclegan,eyelid,130,0.3928,15.37,32.01,0.4108,17.25,27.69
+cyclegan,facial_bones,106,0.3835,14.63,35.58,0.3788,14.65,35.59
